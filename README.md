@@ -45,4 +45,3 @@
 ## Ещё по теме
 
 - [Газета Deckard](https://deckardlab.tech/blog/) — статьи о внедрении ИИ и привлечении клиентов.
-- [AI-telegram-channels](https://github.com/nicelight/AI-telegram-channels) — подборка каналов про разработку с ИИ, на основе которой сделана эта.
